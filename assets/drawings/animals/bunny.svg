@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Bunny body -->
+  <ellipse cx="200" cy="290" rx="70" ry="60"/>
+  <!-- Bunny head -->
+  <circle cx="200" cy="180" r="55"/>
+  <!-- Long ears -->
+  <ellipse cx="160" cy="80" rx="20" ry="70"/>
+  <ellipse cx="240" cy="80" rx="20" ry="70"/>
+  <!-- Inner ears -->
+  <ellipse cx="160" cy="85" rx="10" ry="50"/>
+  <ellipse cx="240" cy="85" rx="10" ry="50"/>
+  <!-- Eyes -->
+  <circle cx="175" cy="170" r="12"/>
+  <circle cx="225" cy="170" r="12"/>
+  <circle cx="178" cy="168" r="4" fill="#333"/>
+  <circle cx="228" cy="168" r="4" fill="#333"/>
+  <!-- Nose -->
+  <ellipse cx="200" cy="195" rx="8" ry="6" fill="#333"/>
+  <!-- Mouth -->
+  <path d="M192,205 L200,215 L208,205"/>
+  <!-- Whiskers -->
+  <line x1="165" y1="200" x2="130" y2="195"/>
+  <line x1="165" y1="208" x2="130" y2="215"/>
+  <line x1="235" y1="200" x2="270" y2="195"/>
+  <line x1="235" y1="208" x2="270" y2="215"/>
+  <!-- Feet -->
+  <ellipse cx="150" cy="340" rx="25" ry="15"/>
+  <ellipse cx="250" cy="340" rx="25" ry="15"/>
+  <!-- Fluffy tail -->
+  <circle cx="270" cy="300" r="20"/>
+</svg>

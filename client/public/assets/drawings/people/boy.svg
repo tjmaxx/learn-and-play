@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Head -->
+  <circle cx="200" cy="80" r="50"/>
+  <!-- Hair -->
+  <path d="M155,50 Q170,30 200,35 Q230,30 245,50"/>
+  <path d="M155,50 Q160,60 155,75"/>
+  <path d="M245,50 Q240,60 245,75"/>
+  <!-- Eyes -->
+  <circle cx="180" cy="75" r="8"/>
+  <circle cx="220" cy="75" r="8"/>
+  <circle cx="182" cy="73" r="3" fill="#333"/>
+  <circle cx="222" cy="73" r="3" fill="#333"/>
+  <!-- Smile -->
+  <path d="M180,100 Q200,120 220,100"/>
+  <!-- Neck -->
+  <rect x="190" y="130" width="20" height="20"/>
+  <!-- Body (shirt) -->
+  <path d="M140,150 L150,250 L250,250 L260,150 Q230,140 200,140 Q170,140 140,150"/>
+  <!-- Arms -->
+  <path d="M140,150 L100,220 L110,230 L155,170"/>
+  <path d="M260,150 L300,220 L290,230 L245,170"/>
+  <!-- Hands -->
+  <circle cx="105" cy="225" r="15"/>
+  <circle cx="295" cy="225" r="15"/>
+  <!-- Legs (pants) -->
+  <rect x="155" y="250" width="35" height="80"/>
+  <rect x="210" y="250" width="35" height="80"/>
+  <!-- Shoes -->
+  <ellipse cx="172" cy="340" rx="25" ry="15"/>
+  <ellipse cx="228" cy="340" rx="25" ry="15"/>
+</svg>

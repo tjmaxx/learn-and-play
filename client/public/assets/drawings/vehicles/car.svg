@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Car body -->
+  <path d="M50,220 L50,260 L350,260 L350,220 L300,220 L280,170 L120,170 L100,220 Z"/>
+  <!-- Windows -->
+  <path d="M130,175 L115,215 L185,215 L185,175 Z"/>
+  <path d="M195,175 L195,215 L275,215 L260,175 Z"/>
+  <!-- Roof line -->
+  <line x1="120" y1="170" x2="280" y2="170"/>
+  <!-- Wheels -->
+  <circle cx="110" cy="270" r="35"/>
+  <circle cx="110" cy="270" r="20"/>
+  <circle cx="290" cy="270" r="35"/>
+  <circle cx="290" cy="270" r="20"/>
+  <!-- Headlights -->
+  <ellipse cx="55" cy="235" rx="8" ry="12"/>
+  <ellipse cx="345" cy="235" rx="8" ry="12"/>
+  <!-- Door handle -->
+  <line x1="200" y1="230" x2="230" y2="230"/>
+  <!-- Bumper -->
+  <rect x="40" y="255" width="320" height="15" rx="5"/>
+</svg>

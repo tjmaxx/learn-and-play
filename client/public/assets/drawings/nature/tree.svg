@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Trunk -->
+  <rect x="175" y="250" width="50" height="120" rx="5"/>
+  <!-- Trunk texture -->
+  <line x1="190" y1="260" x2="190" y2="370"/>
+  <line x1="210" y1="270" x2="210" y2="360"/>
+  <!-- Main foliage -->
+  <circle cx="200" cy="150" r="90"/>
+  <!-- Additional foliage circles -->
+  <circle cx="140" cy="180" r="50"/>
+  <circle cx="260" cy="180" r="50"/>
+  <circle cx="160" cy="110" r="45"/>
+  <circle cx="240" cy="110" r="45"/>
+  <circle cx="200" cy="80" r="40"/>
+  <!-- Small circles for texture -->
+  <circle cx="130" cy="150" r="25"/>
+  <circle cx="270" cy="150" r="25"/>
+  <!-- Roots -->
+  <path d="M175,370 Q150,380 140,370"/>
+  <path d="M225,370 Q250,380 260,370"/>
+</svg>

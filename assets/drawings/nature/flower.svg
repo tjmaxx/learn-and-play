@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Stem -->
+  <path d="M200,200 Q190,280 200,350"/>
+  <!-- Leaves -->
+  <path d="M200,260 Q150,250 140,280 Q150,300 200,280"/>
+  <path d="M200,300 Q250,290 260,320 Q250,340 200,320"/>
+  <!-- Flower center -->
+  <circle cx="200" cy="140" r="30"/>
+  <!-- Petals -->
+  <ellipse cx="200" cy="80" rx="25" ry="40"/>
+  <ellipse cx="200" cy="200" rx="25" ry="40"/>
+  <ellipse cx="140" cy="140" rx="40" ry="25"/>
+  <ellipse cx="260" cy="140" rx="40" ry="25"/>
+  <ellipse cx="155" cy="95" rx="30" ry="20" transform="rotate(-45 155 95)"/>
+  <ellipse cx="245" cy="95" rx="30" ry="20" transform="rotate(45 245 95)"/>
+  <ellipse cx="155" cy="185" rx="30" ry="20" transform="rotate(45 155 185)"/>
+  <ellipse cx="245" cy="185" rx="30" ry="20" transform="rotate(-45 245 185)"/>
+  <!-- Center details -->
+  <circle cx="200" cy="140" r="15"/>
+</svg>

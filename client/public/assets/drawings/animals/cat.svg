@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Cat body -->
+  <ellipse cx="200" cy="280" rx="80" ry="60"/>
+  <!-- Cat head -->
+  <circle cx="200" cy="160" r="70"/>
+  <!-- Ears -->
+  <polygon points="145,100 160,60 180,110"/>
+  <polygon points="255,100 240,60 220,110"/>
+  <!-- Eyes -->
+  <ellipse cx="170" cy="150" rx="15" ry="20"/>
+  <ellipse cx="230" cy="150" rx="15" ry="20"/>
+  <circle cx="170" cy="155" r="5" fill="#333"/>
+  <circle cx="230" cy="155" r="5" fill="#333"/>
+  <!-- Nose -->
+  <polygon points="200,175 190,190 210,190" fill="#333"/>
+  <!-- Mouth -->
+  <path d="M200,190 Q200,210 185,205"/>
+  <path d="M200,190 Q200,210 215,205"/>
+  <!-- Whiskers -->
+  <line x1="140" y1="180" x2="100" y2="170"/>
+  <line x1="140" y1="190" x2="100" y2="195"/>
+  <line x1="260" y1="180" x2="300" y2="170"/>
+  <line x1="260" y1="190" x2="300" y2="195"/>
+  <!-- Tail -->
+  <path d="M280,280 Q340,250 320,320 Q300,370 270,340"/>
+  <!-- Legs -->
+  <ellipse cx="150" cy="330" rx="20" ry="30"/>
+  <ellipse cx="250" cy="330" rx="20" ry="30"/>
+</svg>

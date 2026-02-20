@@ -1,0 +1,8 @@
+{
+  "name": "kids-learn-play",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd client && npm run dev"
+  }
+}

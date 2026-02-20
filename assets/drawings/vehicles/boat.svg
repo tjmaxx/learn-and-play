@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#333" stroke-width="2">
+  <!-- Hull -->
+  <path d="M50,280 L80,320 L320,320 L350,280 L50,280"/>
+  <!-- Deck -->
+  <rect x="80" y="250" width="240" height="30" rx="5"/>
+  <!-- Cabin -->
+  <rect x="150" y="180" width="100" height="70" rx="5"/>
+  <!-- Cabin windows -->
+  <rect x="165" y="195" width="25" height="20" rx="3"/>
+  <rect x="210" y="195" width="25" height="20" rx="3"/>
+  <!-- Cabin door -->
+  <rect x="185" y="220" width="30" height="30" rx="3"/>
+  <!-- Mast -->
+  <line x1="200" y1="180" x2="200" y2="80"/>
+  <!-- Flag -->
+  <path d="M200,80 L240,95 L200,110"/>
+  <!-- Chimney -->
+  <rect x="260" y="210" width="20" height="40"/>
+  <!-- Smoke -->
+  <circle cx="270" cy="195" r="8"/>
+  <circle cx="280" cy="180" r="10"/>
+  <circle cx="295" cy="170" r="8"/>
+  <!-- Waves -->
+  <path d="M30,340 Q60,330 90,340 Q120,350 150,340 Q180,330 210,340 Q240,350 270,340 Q300,330 330,340 Q360,350 390,340"/>
+  <!-- Porthole -->
+  <circle cx="120" cy="290" r="12"/>
+  <circle cx="280" cy="290" r="12"/>
+</svg>
